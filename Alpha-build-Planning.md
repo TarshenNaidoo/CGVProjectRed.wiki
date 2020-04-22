@@ -2,7 +2,7 @@ Alpha Build
 
 Create 1 level.
 Outside level
-
+Textures and models. Should be as basic as possible to get the underlying code to work
 
 TODO:
 Camera
@@ -31,3 +31,7 @@ Creating the world design
 Person 4
 
 Create the zombie and it's movement
+
+Person 5
+
+Start working on realistic models for gun, buildings, etc... with textures
