@@ -1,1 +1,1 @@
-Alpha Build
+Alpha Build Guideline
