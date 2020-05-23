@@ -1,10 +1,12 @@
-Materials different kinds
+Deadline for EVERYTHING is June 1st
+
+Materials different kinds (See if the render supports dynamic shading) (See if imported models have shading techniques)
 
 Reflections - small puddle in a container (Masi)
 
 Comments - (Tarshen)
 
-Shadows
+Shadows (MKZ)
 
 Design Styles
 
@@ -26,13 +28,17 @@ Rename js files to 3d js files to differenciate from 2D ones we will use later (
 
 Transform Stacks?
 
-Bells and whistles
+Indexed face set object - (MKZ)
+
+Bells and whistles:
 
 3rd person control scheme - (Sayan)
 
 Sound - import and play when needed (Sayan)
 
 Bullet hovers around player - (Masi)
+
+Dynamic Skybox - (MKZ)
 
 clouds that implements some form of curve (Masi)
 
