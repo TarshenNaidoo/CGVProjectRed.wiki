@@ -18,6 +18,8 @@ More vertical movement- flight mechanic (Tarshen)
 
 Environmental mapping - reflections in puddles? (Masi)
 
+Raycasting - add dynamic falling collision detection (Tarshen) [done]
+
 Make ground grayer (Tarshen)
 
 Have indexed face sets be the a sculpture or house (Tumelo)
