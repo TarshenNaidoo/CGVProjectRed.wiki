@@ -34,6 +34,6 @@ Sound - import and play when needed (Sayan)
 
 Bullet hovers around player - (Masi)
 
-clouds that implements some form of curve
+clouds that implements some form of curve (Masi)
 
-Scene needs to be modelled in a 1000^3 space
+Scene needs to be modelled in a 1000^3 space (Thapelo)
