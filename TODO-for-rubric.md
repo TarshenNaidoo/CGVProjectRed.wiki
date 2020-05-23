@@ -1,23 +1,39 @@
 Materials different kinds
 
-Reflections - small puddle in a containeer
+Reflections - small puddle in a container (Masi)
 
-Comments
+Comments - (Tarshen)
 
 Shadows
 
 Design Styles
 
-More light - dynamic point light (night and day), light from his eye, light from lanterns
+More light - dynamic point light (night and day) (Tarshen), light from his eye (Masi), light from lanterns (Masi)
 
-More verticality - flight mechanic
+More vertical movement- flight mechanic (Tarshen)
 
-2D level
+2D level - move in the xz plane. For example: Use flat planes for ground and border. Camera will be static and the player will move a sprite within the bounds (Thapelo)
 
-Environmental mapping - reflections in puddles?
+Environmental mapping - reflections in puddles? (Masi)
 
-Make ground grayer
+Make ground grayer (Tarshen)
 
-Have indexed face sets be the a sculpture or house
+Have indexed face sets be the a sculpture or house (Tumelo)
 
-Collision detection - 
+Collision detection - Detect collision direction, normalize, offset normalized movement direction and normalize again (Tarshen)
+
+Rename js files to 3d js files to differenciate from 2D ones we will use later (Tarshen)
+
+Transform Stacks?
+
+Bells and whistles
+
+3rd person control scheme - (Sayan)
+
+Sound - import and play when needed (Sayan)
+
+Bullet hovers around player - (Masi)
+
+clouds that implements some form of curve
+
+Scene needs to be modelled in a 1000^3 space
