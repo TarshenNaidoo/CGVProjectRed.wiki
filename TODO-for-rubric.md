@@ -12,7 +12,7 @@ Design Styles
 
 More light - dynamic point light (night and day) (Tarshen), light from his eye (Masi), light from lanterns (Masi)
 
-More vertical movement- flight mechanic (Tarshen)
+More vertical movement- flight mechanic (Tarshen) [done]
 
 2D level - move in the xz plane. For example: Use flat planes for ground and border. Camera will be static and the player will move a sprite within the bounds (Thapelo)
 
