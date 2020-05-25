@@ -20,7 +20,7 @@ Environmental mapping - reflections in puddles? (Masi)
 
 Raycasting - add dynamic falling collision detection (Tarshen) [done]
 
-Make ground grayer (Tarshen)
+Make ground grayer (Tarshen) [done]
 
 Have indexed face sets be the a sculpture or house (Tumelo)
 
