@@ -4,9 +4,9 @@ Materials different kinds (See if the render supports dynamic shading) (See if i
 
 Reflections - small puddle in a container (Masi)
 
-Zombie animations - Use zombie walking animations etc (Tarshen) [done]
+Zombie animations - Use zombie walking animations etc (Tarshen)
 
-Comments - (Tarshen)
+Comments - (Tarshen) [done]
 
 Shadows (MKZ)
 
