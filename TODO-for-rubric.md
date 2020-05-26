@@ -26,7 +26,7 @@ Make ground grayer (Tarshen) [done]
 
 Have indexed face sets be the a sculpture or house (Tumelo)
 
-Collision detection - Detect collision direction, normalize, offset normalized movement direction and normalize again (Tarshen)
+Collision detection - Detect collision direction, normalize, offset normalized movement direction and normalize again (Tarshen) [done]
 
 Rename js files to 3d js files to differenciate from 2D ones we will use later (Tarshen) [done]
 
