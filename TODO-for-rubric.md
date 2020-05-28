@@ -13,7 +13,7 @@ Shadows (MKZ)
 
 Design Styles
 
-More light - dynamic point light (night and day) (Tarshen), light from his eye (Masi), light from lanterns (Masi)
+More light - dynamic point light (night and day) (Tarshen) [done], light from his eye (Masi), light from lanterns (Masi and Tarshen) [done]
 
 More vertical movement- flight mechanic (Tarshen) [done]
 
