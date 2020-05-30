@@ -2,7 +2,7 @@ Deadline for EVERYTHING is June 1st
 
 Materials different kinds (See if the render supports dynamic shading) (See if imported models have shading techniques)
 
-Reflections - small puddle in a container (Masi)
+Reflections - small puddle in a container (Masi)[done]
 
 Zombie animations - Use zombie walking animations etc (Tarshen) [done]
 Zombie shadows - Fix zombie shadows (Tarshen) [done]
@@ -19,7 +19,7 @@ More vertical movement- flight mechanic (Tarshen) [done]
 
 2D level - move in the xz plane. For example: Use flat planes for ground and border. Camera will be static and the player will move a sprite within the bounds (Thapelo)
 
-Environmental mapping - reflections in puddles? (Masi)
+Environmental mapping - reflections in puddles? (Masi)[done]
 
 Raycasting - add dynamic falling collision detection (Tarshen) [done]
 
@@ -45,6 +45,6 @@ Bullet hovers around player - (Masi)
 
 Dynamic Skybox - (MKZ)
 
-clouds that implements some form of curve (Masi)
+clouds that implements some form of curve (Masi)[done]
 
 Scene needs to be modelled in a 1000^3 space (Thapelo)
